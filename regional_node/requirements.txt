@@ -1,6 +1,6 @@
-grpcio==1.84.0
-grpcio-tools==1.84.0
-protobuf==7.36.2
+grpcio==1.86.1
+grpcio-tools==1.86.1
+protobuf==7.37.1
 ultralytics==8.4.132
 torch==2.14.0
 torchvision==0.29.0
